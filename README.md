@@ -7,7 +7,7 @@ This portfolio is built with [Hugoplate](https://github.com/zeon-studio/hugoplat
 Requirements: Hugo Extended 0.165.0+, Go 1.24+, and Node.js 22+.
 
 ```bash
-git clone --recurse-submodules https://github.com/HRezaeiM/hrezaeim.github.io.git
+git clone --branch portfolio-redesign --recurse-submodules https://github.com/HRezaeiM/hrezaeim.github.io.git
 npm install
 hugo mod get -u
 npm run build
