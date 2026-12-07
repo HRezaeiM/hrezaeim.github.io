@@ -1,25 +1,28 @@
-# Hoora Rezaei Moghaddam | Personal Portfolio
+# Hoora Rezaei Moghaddam | Applied AI Portfolio
 
-A custom, responsive portfolio site for [Hoora Rezaei Moghaddam](https://github.com/HRezaeiM), focused on applied AI, machine learning, LLM systems, and engineering interests.
+This portfolio is built with [Hugoplate](https://github.com/zeon-studio/hugoplate), a Hugo and Tailwind CSS starter released under the MIT licence.
 
-## Local preview
+## Local development
 
-This is a static site. Open `index.html` in a browser, or run a small local server from the repository root:
+Requirements: Hugo Extended 0.165.0+, Go 1.24+, and Node.js 22+.
 
 ```bash
-python -m http.server 8000
+git clone --recurse-submodules https://github.com/HRezaeiM/hrezaeim.github.io.git
+npm install
+hugo mod get -u
+npm run build
+hugo server
 ```
-
-Then visit http://localhost:8000.
 
 ## Deployment
 
-The site is designed for GitHub Pages and uses no build step or external JavaScript dependencies. It is published from the `portfolio-redesign` branch at the repository root.
+GitHub Actions builds the Hugo site and deploys the generated `public/` directory to GitHub Pages.
 
-## Editing content
+## Content
 
-- Main page: `index.html`
-- Styles: `assets/css/portfolio.css`
-- Navigation behavior: `assets/js/portfolio.js`
+- Homepage content: `content/english/_index.md`
+- Navigation: `config/_default/menus.en.toml`
+- Theme colours and fonts: `data/theme.json`
+- Additional styles: `assets/css/custom.css`
 
-The public page presents professional interests and areas of expertise without listing individual work projects.
+The portfolio intentionally uses no personal profile photograph. The header uses a text wordmark.

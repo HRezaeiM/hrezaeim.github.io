@@ -1,0 +1,44 @@
+{
+  "colors": {
+    "default": {
+      "theme_color": {
+        "primary": "#92785f",
+        "body": "#fbfaf7",
+        "border": "#e8e3db",
+        "light": "#f2efe9",
+        "dark": "#292722"
+      },
+      "text_color": {
+        "text": "#57534d",
+        "text_dark": "#292722",
+        "text_light": "#777168"
+      }
+    },
+    "darkmode": {
+      "theme_color": {
+        "primary": "#c5aa8d",
+        "body": "#211f1c",
+        "border": "#403c36",
+        "light": "#2c2925",
+        "dark": "#fbfaf7"
+      },
+      "text_color": {
+        "text": "#c8c1b7",
+        "text_dark": "#fbfaf7",
+        "text_light": "#b5ada2"
+      }
+    }
+  },
+  "fonts": {
+    "font_family": {
+      "primary": "Inter:wght@400;500;600;700",
+      "primary_type": "sans-serif",
+      "secondary": "DM+Serif+Display",
+      "secondary_type": "serif"
+    },
+    "font_size": {
+      "base": "16",
+      "scale": "1.2"
+    }
+  }
+}

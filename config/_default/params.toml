@@ -1,0 +1,85 @@
+#################### Site identity ###############################
+favicon = "images/favicon.svg"
+logo = ""
+logo_darkmode = ""
+logo_text = "Hoora Rezaei Moghaddam"
+logo_width = "auto"
+logo_height = "32px"
+navbar_fixed = true
+theme_switcher = false
+theme_default = "light"
+mainSections = []
+contact_form_action = "#contact"
+copyright = "© 2026 Hoora Rezaei Moghaddam. Built with Hugoplate."
+
+[preloader]
+enable = false
+preloader = ""
+
+[navigation_button]
+enable = true
+label = "Let's connect"
+link = "#contact"
+
+[llms]
+generate_llms_txt = true
+generate_llms_full_txt = true
+include = []
+exclude = []
+
+[search]
+enable = false
+primary_color = "#8b735b"
+include_sections = []
+show_image = false
+show_description = true
+show_tags = false
+show_categories = false
+
+[announcement]
+enable = false
+expire_days = 7
+content = ""
+
+[metadata]
+keywords = ["Applied AI", "Machine Learning", "AI Engineering", "LLM Systems"]
+description = "Hoora Rezaei Moghaddam is a machine learning engineer working across applied AI, LLM systems, and production machine learning."
+author = "Hoora Rezaei Moghaddam"
+twitter = ""
+image = ""
+
+[site_verification]
+google = ""
+bing = ""
+baidu = ""
+facebook = ""
+mastodon = ""
+
+[cookies]
+enable = false
+expire_days = 60
+content = ""
+button = "I Accept"
+
+[mermaid]
+js_url = "https://cdn.jsdelivr.net/npm/mermaid@latest/dist/mermaid.esm.min.mjs"
+
+[widgets]
+sidebar = []
+
+[google_map]
+enable = false
+map_api_key = ""
+map_latitude = ""
+map_longitude = ""
+map_marker = ""
+
+[subscription]
+enable = false
+mailchimp_form_action = ""
+mailchimp_form_name = ""
+
+[open_remark]
+enable = false
+site_key = ""
+embed_url = ""

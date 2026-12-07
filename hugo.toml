@@ -1,0 +1,94 @@
+######################## default configuration ####################
+baseURL = "https://hrezaeim.github.io/"
+title = "Hoora Rezaei Moghaddam | Applied AI & Machine Learning"
+theme = "hugoplate"
+timeZone = "America/Toronto"
+summaryLength = 20
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+hasCJKLanguage = false
+
+########################### Services #############################
+[services]
+[services.googleAnalytics]
+ID = ""
+
+########################## Permalinks ############################
+[permalinks.page]
+"pages" = "/:slugorcontentbasename/"
+
+########################## Pagination ############################
+[pagination]
+disableAliases = false
+pagerSize = 10
+path = "page"
+
+############################# Build ##############################
+[build]
+[build.buildStats]
+enable = true
+[[build.cachebusters]]
+source = 'assets/notwatching/hugo_stats\.json'
+target = "css"
+
+############################# Modules ############################
+[[module.mounts]]
+source = "assets"
+target = "assets"
+[[module.mounts]]
+disableWatch = true
+source = "hugo_stats.json"
+target = "assets/notwatching/hugo_stats.json"
+
+############################ Outputs #############################
+[outputs]
+home = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "llms", "llmsfull", "md"]
+page = ["HTML", "RSS", "md"]
+section = ["HTML", "RSS", "md"]
+taxonomy = ["HTML", "RSS", "md"]
+term = ["HTML", "RSS", "md"]
+
+############################ Imaging #############################
+[imaging]
+resampleFilter = "Lanczos"
+[imaging.jpeg]
+quality = 80
+[imaging.webp]
+quality = 80
+
+############################ Caches ##############################
+[caches]
+[caches.images]
+dir = ":resourceDir/_gen"
+maxAge = "720h"
+[caches.assets]
+dir = ":resourceDir/_gen"
+maxAge = "720h"
+
+############################ Markup ##############################
+[markup]
+[markup.goldmark.renderer]
+unsafe = true
+[markup.highlight]
+style = "monokai"
+lineNumbersInTable = false
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 5
+ordered = true
+
+########################### Media types ###########################
+[mediaTypes]
+[mediaTypes."application/manifest+json"]
+suffixes = ["webmanifest"]
+
+########################### Output formats #######################
+[outputFormats]
+[outputFormats.WebAppManifest]
+mediaType = "application/manifest+json"
+rel = "manifest"
+[outputFormats.SearchIndex]
+mediaType = "application/json"
+baseName = "searchindex"
+isPlainText = true
+notAlternative = true

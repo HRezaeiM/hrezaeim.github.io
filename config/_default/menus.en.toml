@@ -1,0 +1,43 @@
+############# Main navigation ##############
+
+[[main]]
+name = "Home"
+url = "#top"
+weight = 1
+
+[[main]]
+name = "About"
+url = "#about"
+weight = 2
+
+[[main]]
+name = "Expertise"
+url = "#expertise"
+weight = 3
+
+[[main]]
+name = "Certificates"
+url = "#certifications"
+weight = 4
+
+[[main]]
+name = "Contact"
+url = "#contact"
+weight = 5
+
+############# Footer navigation #############
+
+[[footer]]
+name = "About"
+url = "#about"
+weight = 1
+
+[[footer]]
+name = "Expertise"
+url = "#expertise"
+weight = 2
+
+[[footer]]
+name = "Certificates"
+url = "#certifications"
+weight = 3
