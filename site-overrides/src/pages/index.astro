@@ -28,36 +28,44 @@ const expertise = [
 
 const experiences = [
   {
-    dates: "Apr 2024 – Present",
+    dates: "Dec 2024 – Present",
     role: "Machine Learning Engineer",
     company: "Wawanesa",
     location: "Toronto, ON",
     summary:
-      "Design and deploy production machine learning and GenAI/LLM applications for insurance risk, pricing, churn, and fraud detection.",
+      "Develop applied machine learning and Generative AI solutions, from predictive modelling and experimentation to agentic workflows, retrieval-based assistants, and evaluation.",
   },
   {
-    dates: "Sep 2020 – Apr 2024",
+    dates: "Apr 2024 – Jul 2026",
+    role: "Machine Learning Operations Engineer",
+    company: "Wawanesa Insurance",
+    location: "",
+    summary:
+      "Support production machine learning systems through automated data pipelines, model deployment and serving, experiment tracking, monitoring, drift detection, retraining, and operational troubleshooting.",
+  },
+  {
+    dates: "Sep 2020 – Mar 2024",
     role: "Applied Machine Learning Engineer",
     company: "Laivly",
     location: "Winnipeg, MB",
     summary:
-      "Built production NLP and conversational AI systems, combining transformer model development, inference optimization, and applied research.",
+      "Built production natural language processing and conversational AI systems, fine-tuned transformer models, optimized inference, and applied research on data imbalance and model drift.",
   },
   {
-    dates: "May 2019 – Jul 2020",
+    dates: "May 2019 – Aug 2020",
     role: "Machine Learning Engineer",
     company: "Sightline Innovation Inc.",
     location: "Winnipeg, MB",
     summary:
-      "Developed and evaluated predictive machine learning and deep learning models, taking applied work from experimentation through cloud deployment.",
+      "Developed predictive and deep learning models, engineered features from structured and unstructured data, and moved applied research from experimentation into cloud production.",
   },
   {
-    dates: "Dec 2016 – Dec 2019",
+    dates: "Jan 2017 – Nov 2019",
     role: "Research Assistant",
     company: "University of Winnipeg",
     location: "Winnipeg, MB",
     summary:
-      "Conducted ML/NLP research focused on large-scale information extraction, entity extraction, pattern mining, and knowledge discovery.",
+      "Researched machine learning and natural language processing for large-scale information extraction, entity extraction, pattern mining, and knowledge discovery.",
   },
 ];
 
@@ -227,7 +235,7 @@ const approach = [
                 </div>
                 <h3 class="portfolio-timeline-role">{item.role}</h3>
                 <p class="portfolio-timeline-company">
-                  {item.company} <span aria-hidden="true">·</span> {item.location}
+                  {item.company}{item.location && <> <span aria-hidden="true">·</span> {item.location}</>}
                 </p>
                 <p class="portfolio-timeline-summary">{item.summary}</p>
               </article>

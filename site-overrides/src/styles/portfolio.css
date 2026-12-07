@@ -743,3 +743,40 @@
     margin-top: 2.5rem;
   }
 }
+
+
+/* Detailed experience page */
+.portfolio-timeline-scope {
+  margin: -.05rem 0 .4rem;
+  color: var(--color-text-light);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .035em;
+}
+
+.dark .portfolio-timeline-scope {
+  color: var(--color-darkmode-text-light);
+}
+
+.portfolio-experience-bullets {
+  max-width: 780px;
+  margin: 0 0 1.2rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+  color: var(--color-text);
+  font-size: .94rem;
+  line-height: 1.8;
+}
+
+.dark .portfolio-experience-bullets {
+  color: var(--color-darkmode-text);
+}
+
+.portfolio-experience-bullets li {
+  margin: 0 0 .45rem;
+  padding-left: .15rem;
+}
+
+.portfolio-home-timeline .portfolio-timeline-company {
+  margin-bottom: .65rem;
+}
