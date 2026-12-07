@@ -1,0 +1,119 @@
+---
+import Base from "@/layouts/Base.astro";
+import "@/styles/portfolio.css";
+
+const certifications = [
+  {
+    name: "Introducing Multimodal Llama 3.2",
+    source: "Meta",
+    url: "https://www.deeplearning.ai/courses/introducing-multimodal-llama-3-2",
+  },
+  {
+    name: "Intro to Federated Learning",
+    source: "Flower Labs",
+    url: "https://www.deeplearning.ai/courses/intro-to-federated-learning",
+  },
+  {
+    name: "Full Stack Java Development",
+    source: "ComIT",
+    url: "https://media.licdn.com/dms/image/v2/C4E2DAQFP5CY_6gV3Og/profile-treasury-image-shrink_8192_8192/profile-treasury-image-shrink_8192_8192/0/1596848610847?e=1797267600&v=beta&t=M-VjVaH3Yhsk5XH5VbYu0F37C0wOHlTpLC6LNi3ngME",
+  },
+  {
+    name: "Docker and Kubernetes: The Complete Guide",
+    source: "Udemy",
+    url: "https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/?srsltid=AY6E961x6lP3zWcIxH0-C01knvwYczvNxaFOFWzc6sOO5KUukMWcWmEB&couponCode=MT261207G1",
+  },
+  {
+    name: "Introduction to Machine Learning",
+    source: "Coursera",
+    url: "https://www.coursera.org/specializations/machine-learning-introduction/paidmedia?utm_medium=sem&utm_source=gg&utm_campaign=b2c_namer_machine-learning-introduction_stanford_ftcof_specializations_px_dr_bau_gg_sem_pr-bd_us-ca_en_m_hyb_16-10_x&campaignid=685340575&adgroupid=32639001781&device=c&keyword=machine%20learning%20tutorial&matchtype=b&network=g&devicemodel=&creativeid=650958196470&assetgroupid=&targetid=aud-2425154208156:kwd-321241706114&extensionid=&placement=&gad_source=1&gad_campaignid=685340575&gbraid=0AAAAADdKX6ZAXtniTHOj4CsP5dSf9Ceix&gclid=Cj0KCQiAz9nYBhDbARIsAHKZyotpS0iDMxzyL5RQuOw8vW4RQdrt1gJxyrUVQqMUy379I0bmASKYzcgaAoqqEALw_wcB#about",
+  },
+];
+---
+
+<Base
+  title="Certificates & Courses | Hoora Rezaei Moghaddam"
+  description="Selected courses and certificates in machine learning, generative AI, federated learning, and software development."
+>
+  <section class="section portfolio-experience-hero">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <p class="portfolio-section-index">Learning and development</p>
+          <h1 class="portfolio-experience-title">Certificates & courses</h1>
+          <p class="portfolio-experience-intro">
+            A selection of courses and certificates from my continued learning
+            in machine learning, generative AI, federated learning, and software
+            development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-section">
+    <div class="container">
+      <div class="row items-start">
+        <div class="mb-6 md:col-4 md:mb-0">
+          <p class="portfolio-section-index">01 / Certificates</p>
+          <p class="portfolio-section-aside">Courses and credentials</p>
+        </div>
+        <div class="md:col-8">
+          <div class="portfolio-cert-list">
+            {certifications.map((item, index) => (
+              <a
+                class="portfolio-cert"
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${item.name} course or certificate`}
+              >
+                <span class="portfolio-cert-number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div class="portfolio-cert-main">
+                  <h2>{item.name}</h2>
+                  <p>{item.source}</p>
+                </div>
+                <svg
+                  class="portfolio-cert-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-contact">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-9 text-center">
+          <p class="portfolio-section-index">Continue the conversation</p>
+          <h2 class="portfolio-contact-title">Interested in connecting?</h2>
+          <div class="portfolio-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.linkedin.com/in/hoorarezaeim/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Connect on LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-outline-primary" href="/">Back to homepage</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
