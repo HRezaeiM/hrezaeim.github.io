@@ -29,7 +29,7 @@ const expertise = [
 const certifications = [
   {
     name: "Introducing Multimodal Llama 3.2",
-    source: "DeepLearning.AI",
+    source: "Meta",
     url: "https://www.deeplearning.ai/courses/introducing-multimodal-llama-3-2",
   },
   {
@@ -205,7 +205,18 @@ const approach = [
                   <h3>{item.name}</h3>
                   <p>{item.source}</p>
                 </div>
-                <span class="portfolio-cert-arrow" aria-hidden="true">↗</span>
+                <svg
+                  class="portfolio-cert-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
               </a>
             ))}
           </div>
