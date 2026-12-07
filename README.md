@@ -1,6 +1,6 @@
-# Hoora Rezaei | Personal Portfolio
+# Hoora Rezaei Moghaddam | Personal Portfolio
 
-A custom, responsive portfolio site for [Hoora Rezaei Moghaddam](https://github.com/HRezaeiM), focused on applied AI, machine learning, LLM systems, and production engineering.
+A custom, responsive portfolio site for [Hoora Rezaei Moghaddam](https://github.com/HRezaeiM), focused on applied AI, machine learning, LLM systems, and engineering interests.
 
 ## Local preview
 
@@ -14,7 +14,7 @@ Then visit http://localhost:8000.
 
 ## Deployment
 
-The site is designed for GitHub Pages and uses no build step or external JavaScript dependencies. Once the redesign is ready, publish the repository root from the selected branch in **Settings → Pages**.
+The site is designed for GitHub Pages and uses no build step or external JavaScript dependencies. It is published from the `portfolio-redesign` branch at the repository root.
 
 ## Editing content
 
@@ -22,4 +22,4 @@ The site is designed for GitHub Pages and uses no build step or external JavaScr
 - Styles: `assets/css/portfolio.css`
 - Navigation behavior: `assets/js/portfolio.js`
 
-Project summaries are intentionally written at a high level to avoid disclosing confidential company information.
+The public page presents professional interests and areas of expertise without listing individual work projects.
