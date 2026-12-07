@@ -1,0 +1,58 @@
+{
+  "site": {
+    "title": "Hoora Rezaei Moghaddam | Applied AI & Machine Learning",
+    "base_url": "https://hrezaeim.github.io",
+    "base_path": "/",
+    "trailing_slash": false,
+    "favicon": "/images/favicon.svg",
+    "logo": "",
+    "logo_darkmode": "",
+    "logo_width": "150",
+    "logo_height": "30",
+    "logo_text": "Hoora Rezaei Moghaddam"
+  },
+  "settings": {
+    "search": false,
+    "sticky_header": true,
+    "theme_switcher": true,
+    "default_theme": "dark",
+    "pagination": 6,
+    "summary_length": 200,
+    "blog_folder": "blog"
+  },
+  "announcement": {
+    "enable": false,
+    "content": "",
+    "expire_days": 7
+  },
+  "params": {
+    "contact_form_action": "#contact",
+    "copyright": "© 2026 Hoora Rezaei Moghaddam. Built with Astroplate."
+  },
+  "navigation_button": {
+    "enable": true,
+    "label": "Let's connect",
+    "link": "#contact"
+  },
+  "google_tag_manager": {
+    "enable": false,
+    "gtm_id": ""
+  },
+  "disqus": {
+    "enable": false,
+    "shortname": "",
+    "settings": {}
+  },
+  "metadata": {
+    "meta_author": "Hoora Rezaei Moghaddam",
+    "meta_image": "/images/og-image.svg",
+    "meta_description": "Hoora Rezaei Moghaddam combines machine learning research and engineering to explore and build practical AI systems."
+  },
+  "llms": {
+    "generate_llms_txt": true,
+    "generate_llms_full_txt": true,
+    "generate_individual_md": true,
+    "include": ["/"],
+    "exclude": []
+  }
+}

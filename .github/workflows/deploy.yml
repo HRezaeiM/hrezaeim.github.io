@@ -1,4 +1,4 @@
-name: Deploy Hugo site to GitHub Pages
+name: Deploy Astroplate portfolio to GitHub Pages
 
 on:
   push:
@@ -12,54 +12,69 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
-
-env:
-  HUGO_ENV: production
-  HUGO_VERSION: "0.165.0"
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository and Hugoplate theme
+      - name: Checkout portfolio and Astroplate theme
         uses: actions/checkout@v4
         with:
           submodules: recursive
           fetch-depth: 0
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Set up Go
-        uses: actions/setup-go@v5
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
         with:
-          go-version: "1.24"
+          version: "11.17.0"
+          run_install: false
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "22.12.0"
+          cache: "pnpm"
+          cache-dependency-path: astroplate/pnpm-lock.yaml
 
-      - name: Install Hugo Extended
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: "0.165.0"
-          extended: true
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
 
-      - name: Install Tailwind dependencies
-        run: npm install --no-audit --no-fund
+      - name: Apply personal portfolio and remove starter demo content
+        shell: bash
+        run: |
+          find astroplate/src/content -type f -delete
+          rm -rf astroplate/src/pages/about.astro
+          rm -rf astroplate/src/pages/contact.astro
+          rm -rf astroplate/src/pages/blog
+          rm -rf astroplate/src/pages/authors
+          rm -rf astroplate/src/pages/categories
+          rm -rf astroplate/src/pages/tags
+          rm -f 'astroplate/src/pages/[regular].astro'
+          mkdir -p astroplate/src/content/blog
+          mkdir -p astroplate/src/content/authors
+          mkdir -p astroplate/src/content/pages
+          mkdir -p astroplate/src/content/about
+          mkdir -p astroplate/src/content/contact
+          mkdir -p astroplate/src/content/homepage
+          mkdir -p astroplate/src/content/sections
+          cp -a site-overrides/src/. astroplate/src/
+          rm -rf astroplate/public/images
+          mkdir -p astroplate/public/images
+          cp -a site-overrides/public/. astroplate/public/
 
-      - name: Resolve Hugo modules
-        run: hugo mod get -u
+      - name: Install dependencies
+        working-directory: astroplate
+        run: pnpm install --frozen-lockfile
 
-      - name: Build site
-        run: npm run build
+      - name: Build Astroplate
+        working-directory: astroplate
+        run: pnpm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: astroplate/dist
 
   deploy:
     environment:

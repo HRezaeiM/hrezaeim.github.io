@@ -1,28 +1,33 @@
-# Hoora Rezaei Moghaddam | Applied AI Portfolio
+# Hoora Rezaei Moghaddam
 
-This portfolio is built with [Hugoplate](https://github.com/zeon-studio/hugoplate), a Hugo and Tailwind CSS starter released under the MIT licence.
+Personal portfolio website built on the official [Astroplate](https://github.com/zeon-studio/astroplate) starter by Zeon Studio.
+
+## Stack
+
+- Astro
+- Tailwind CSS
+- TypeScript
+- Astroplate's native dark/light theme switcher
+
+The website defaults to dark mode and includes a visible switch to light mode. The page is a single-page professional profile. It does not include work-project case studies, template demo posts, or a profile photograph.
 
 ## Local development
 
-Requirements: Hugo Extended 0.165.0+, Go 1.24+, and Node.js 22+.
+Clone with the theme submodule:
 
 ```bash
-git clone --branch portfolio-redesign --recurse-submodules https://github.com/HRezaeiM/hrezaeim.github.io.git
-npm install
-hugo mod get -u
-npm run build
-hugo server
+git clone --recurse-submodules https://github.com/HRezaeiM/hrezaeim.github.io.git
+cd astroplate
+cp -a ../site-overrides/src/. src/
+cp -a ../site-overrides/public/. public/
+pnpm install --frozen-lockfile
+pnpm run dev
 ```
 
 ## Deployment
 
-GitHub Actions builds the Hugo site and deploys the generated `public/` directory to GitHub Pages.
+GitHub Actions checks out the Astroplate submodule, overlays the personal site configuration and content, removes unused demo content, builds the Astro site, and deploys `dist/` to GitHub Pages.
 
-## Content
+## Theme and license
 
-- Homepage content: `content/english/_index.md`
-- Navigation: `config/_default/menus.en.toml`
-- Theme colours and fonts: `data/theme.json`
-- Additional styles: `assets/css/custom.css`
-
-The portfolio intentionally uses no personal profile photograph. The header uses a text wordmark.
+Astroplate is MIT licensed. Its original demonstration images are not redistributed or used on this portfolio. See the theme submodule and its license for details.

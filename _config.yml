@@ -1,9 +1,0 @@
-title: "Hoora Rezaei Moghaddam | Applied AI & Machine Learning"
-description: "Machine learning engineer working across applied AI, LLM systems, and production machine learning."
-url: "https://hrezaeim.github.io"
-baseurl: ""
-markdown: kramdown
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock

@@ -1,0 +1,14 @@
+{
+  "main": [
+    {
+      "name": "GitHub",
+      "icon": "FaGithub",
+      "link": "https://github.com/HRezaeiM"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "FaLinkedin",
+      "link": "https://www.linkedin.com/in/hoorarezaeim/"
+    }
+  ]
+}

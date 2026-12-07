@@ -1,0 +1,252 @@
+---
+import Base from "@/layouts/Base.astro";
+import "@/styles/portfolio.css";
+
+const expertise = [
+  {
+    number: "01",
+    title: "Applied machine learning",
+    description:
+      "Exploring, developing, training, and evaluating machine learning models with a focus on measurable performance and practical use.",
+    tags: ["Model development", "Feature engineering", "Evaluation"],
+  },
+  {
+    number: "02",
+    title: "LLM and agentic systems",
+    description:
+      "Working with large language models, structured extraction, prompt design, and agentic approaches to solve complex tasks.",
+    tags: ["LLMs", "Prompt engineering", "Agentic architectures"],
+  },
+  {
+    number: "03",
+    title: "AI and ML engineering",
+    description:
+      "Connecting experimentation with dependable software, data workflows, deployment, monitoring, and continuous improvement.",
+    tags: ["Python", "SQL", "MLflow", "MLOps"],
+  },
+];
+
+const certifications = [
+  { name: "Introducing Multimodal Llama 3.2", source: "Meta" },
+  { name: "Intro to Federated Learning", source: "Flower Labs" },
+  { name: "Full Stack Java Development", source: "ComIT" },
+  { name: "Docker and Kubernetes: The Complete Guide", source: "Udemy" },
+  { name: "Introduction to Machine Learning", source: "Coursera" },
+];
+
+const approach = [
+  {
+    number: "01",
+    title: "Understand the problem",
+    description:
+      "Start with the real need, the people involved, the available information, and a clear definition of success.",
+  },
+  {
+    number: "02",
+    title: "Explore and experiment",
+    description:
+      "Research possible approaches, challenge assumptions, and test feasibility before committing to a solution.",
+  },
+  {
+    number: "03",
+    title: "Build and evaluate",
+    description:
+      "Develop the model or system, measure how it performs, and understand where it succeeds or falls short.",
+  },
+  {
+    number: "04",
+    title: "Improve with evidence",
+    description:
+      "Use evaluation and feedback to refine the solution and make it more useful, reliable, and maintainable.",
+  },
+];
+---
+
+<Base
+  title="Hoora Rezaei Moghaddam | Applied AI & Machine Learning"
+  description="Hoora Rezaei Moghaddam combines machine learning research and engineering to explore and build practical AI systems."
+>
+  <section class="section portfolio-hero" id="top">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10 text-center">
+          <p class="portfolio-eyebrow">
+            <span class="portfolio-status-dot"></span>
+            Applied AI <span>/</span> Machine Learning <span>/</span> Engineering
+          </p>
+          <h1 class="portfolio-hero-title">
+            I combine machine learning research and engineering to solve practical problems.
+          </h1>
+          <p class="portfolio-hero-copy">
+            I'm Hoora Rezaei Moghaddam. I work across applied machine learning,
+            LLM systems, and AI engineering, with an interest in exploring new
+            approaches and turning promising ideas into useful solutions.
+          </p>
+          <div class="portfolio-actions">
+            <a class="btn btn-primary" href="#expertise">
+              Explore my expertise <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-outline-primary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-hero-foot">
+        <span>Research-minded</span>
+        <span>Experiment-driven</span>
+        <span>Engineering-focused</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm portfolio-section" id="about">
+    <div class="container">
+      <div class="row items-start">
+        <div class="mb-6 md:col-4 md:mb-0">
+          <p class="portfolio-section-index">01 / About</p>
+          <p class="portfolio-section-aside">A little about how I work</p>
+        </div>
+        <div class="md:col-8">
+          <h2 class="portfolio-section-title">
+            Curious about the research. Focused on what works.
+          </h2>
+          <div class="portfolio-about-copy">
+            <p>
+              My interests sit at the intersection of machine learning,
+              software engineering, and practical problem-solving. I enjoy
+              understanding a challenge, researching different ways to approach
+              it, and figuring out what is worth building.
+            </p>
+            <p>
+              I like moving between experimentation and implementation: testing
+              new AI approaches, building proofs of concept, developing and
+              evaluating models, and working with people to understand what
+              would make a solution genuinely useful.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-section portfolio-section-alt" id="expertise">
+    <div class="container">
+      <div class="row items-end mb-12">
+        <div class="mb-5 md:col-4 md:mb-0">
+          <p class="portfolio-section-index">02 / Expertise</p>
+          <p class="portfolio-section-aside">Areas I work across</p>
+        </div>
+        <div class="md:col-8">
+          <h2 class="portfolio-section-title mb-0">
+            Research, models, and the engineering around them.
+          </h2>
+        </div>
+      </div>
+      <div class="row">
+        {expertise.map((item) => (
+          <div class="mb-6 md:col-4">
+            <article class="portfolio-card h-full">
+              <p class="portfolio-card-number">{item.number}</p>
+              <h3>{item.title}</h3>
+              <p class="portfolio-card-description">{item.description}</p>
+              <ul class="portfolio-tags">
+                {item.tags.map((tag) => <li>{tag}</li>)}
+              </ul>
+            </article>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-section" id="certifications">
+    <div class="container">
+      <div class="row items-start">
+        <div class="mb-6 md:col-4 md:mb-0">
+          <p class="portfolio-section-index">03 / Certifications</p>
+          <p class="portfolio-section-aside">Courses and learning</p>
+        </div>
+        <div class="md:col-8">
+          <h2 class="portfolio-section-title">
+            Learning is part of the work.
+          </h2>
+          <div class="portfolio-cert-list">
+            {certifications.map((item, index) => (
+              <article class="portfolio-cert">
+                <span class="portfolio-cert-number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div class="portfolio-cert-main">
+                  <h3>{item.name}</h3>
+                  <p>{item.source}</p>
+                </div>
+                <span class="portfolio-cert-arrow" aria-hidden="true">↗</span>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-section portfolio-section-alt" id="approach">
+    <div class="container">
+      <div class="row items-start">
+        <div class="mb-8 md:col-4 md:mb-0">
+          <p class="portfolio-section-index">04 / Approach</p>
+          <p class="portfolio-section-aside">How I approach a challenge</p>
+          <h2 class="portfolio-section-title mt-6">
+            From a good question to a useful answer.
+          </h2>
+        </div>
+        <div class="md:col-8">
+          <div class="portfolio-steps">
+            {approach.map((item) => (
+              <article class="portfolio-step">
+                <span class="portfolio-step-number">{item.number}</span>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section portfolio-contact" id="contact">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-9 text-center">
+          <p class="portfolio-section-index">05 / Contact</p>
+          <h2 class="portfolio-contact-title">
+            Interested in thoughtful conversations about AI?
+          </h2>
+          <p class="portfolio-contact-copy">
+            I'd be happy to connect about applied AI, machine learning,
+            research, or interesting problems worth exploring.
+          </p>
+          <div class="portfolio-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.linkedin.com/in/hoorarezaeim/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Connect on LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="btn btn-outline-primary"
+              href="https://github.com/HRezaeiM"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

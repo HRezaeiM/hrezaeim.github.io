@@ -1,0 +1,15 @@
+{
+  "main": [
+    { "name": "Home", "url": "#top" },
+    { "name": "About", "url": "#about" },
+    { "name": "Expertise", "url": "#expertise" },
+    { "name": "Certificates", "url": "#certifications" },
+    { "name": "Contact", "url": "#contact" }
+  ],
+  "footer": [
+    { "name": "About", "url": "#about" },
+    { "name": "Expertise", "url": "#expertise" },
+    { "name": "Certificates", "url": "#certifications" },
+    { "name": "Contact", "url": "#contact" }
+  ]
+}
