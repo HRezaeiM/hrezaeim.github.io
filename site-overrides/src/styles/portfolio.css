@@ -243,6 +243,22 @@
   gap: 1rem;
   padding: 1.35rem 0;
   border-bottom: 1px solid var(--color-border);
+  color: inherit;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+
+.portfolio-cert:hover .portfolio-cert-arrow {
+  transform: translate(2px, -2px);
+}
+
+.portfolio-cert:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.dark .portfolio-cert:focus-visible {
+  outline-color: var(--color-darkmode-primary);
 }
 
 .dark .portfolio-cert {
@@ -253,6 +269,10 @@
 .portfolio-cert-arrow {
   color: var(--color-text-light);
   font-size: .75rem;
+}
+
+.portfolio-cert-arrow {
+  transition: transform .2s ease;
 }
 
 .dark .portfolio-cert-number,
