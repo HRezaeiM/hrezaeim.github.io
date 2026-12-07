@@ -32,7 +32,7 @@
   "navigation_button": {
     "enable": true,
     "label": "Let's connect",
-    "link": "#contact"
+    "link": "https://www.linkedin.com/in/hoorarezaeim/"
   },
   "google_tag_manager": {
     "enable": false,
