@@ -426,3 +426,165 @@
     transform: none;
   }
 }
+
+
+/* Work experience page */
+.portfolio-experience-hero {
+  padding-top: clamp(4.5rem, 9vw, 7rem);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.portfolio-experience-title {
+  margin-bottom: 1.25rem;
+  font-family: var(--font-secondary);
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -.055em;
+  line-height: 1.05;
+}
+
+.portfolio-experience-intro {
+  max-width: 760px;
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.9;
+}
+
+.dark .portfolio-experience-intro {
+  color: var(--color-darkmode-text-light);
+}
+
+.portfolio-timeline {
+  position: relative;
+  padding-left: 2.5rem;
+}
+
+.portfolio-timeline::before {
+  position: absolute;
+  top: .45rem;
+  bottom: .7rem;
+  left: .45rem;
+  width: 2px;
+  background: var(--color-border);
+  content: "";
+}
+
+.dark .portfolio-timeline::before {
+  background: var(--color-darkmode-border);
+}
+
+.portfolio-timeline-item {
+  position: relative;
+  padding: 0 0 3.25rem;
+}
+
+.portfolio-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.portfolio-timeline-item::before {
+  position: absolute;
+  top: .35rem;
+  left: -2.5rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 3px solid var(--color-body);
+  border-radius: 999px;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--color-primary);
+  content: "";
+}
+
+.dark .portfolio-timeline-item::before {
+  border-color: var(--color-darkmode-body);
+  background: var(--color-darkmode-primary);
+  box-shadow: 0 0 0 1px var(--color-darkmode-primary);
+}
+
+.portfolio-timeline-date {
+  margin: 0 0 .65rem;
+  color: var(--color-text-light);
+  font-size: .82rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.dark .portfolio-timeline-date {
+  color: var(--color-darkmode-text-light);
+}
+
+.portfolio-timeline-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .85rem;
+}
+
+.portfolio-timeline-role {
+  margin: 0 0 .35rem;
+  font-family: var(--font-secondary);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+
+.portfolio-timeline-company {
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: .92rem;
+  font-weight: 500;
+}
+
+.dark .portfolio-timeline-company {
+  color: var(--color-darkmode-text-light);
+}
+
+.portfolio-timeline-number {
+  flex: 0 0 auto;
+  padding-top: .15rem;
+  color: var(--color-text-light);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.dark .portfolio-timeline-number {
+  color: var(--color-darkmode-text-light);
+}
+
+.portfolio-timeline-summary {
+  max-width: 760px;
+  margin: 0 0 1.15rem;
+  color: var(--color-text);
+  font-size: .98rem;
+  line-height: 1.85;
+}
+
+.dark .portfolio-timeline-summary {
+  color: var(--color-darkmode-text);
+}
+
+@media (max-width: 767px) {
+  .portfolio-experience-hero {
+    padding-top: 4rem;
+  }
+
+  .portfolio-timeline {
+    padding-left: 2rem;
+  }
+
+  .portfolio-timeline-item::before {
+    left: -2rem;
+  }
+
+  .portfolio-timeline-item {
+    padding-bottom: 2.5rem;
+  }
+
+  .portfolio-timeline-heading {
+    gap: .5rem;
+  }
+}
