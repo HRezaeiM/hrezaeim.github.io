@@ -83,3 +83,12 @@ mailchimp_form_name = ""
 enable = false
 site_key = ""
 embed_url = ""
+
+# Local resources keep Hugoplate's optional asset bundles non-empty.
+[[plugins.css]]
+link = "css/custom.css"
+lazy = true
+
+[[plugins.js]]
+link = "js/portfolio.js"
+lazy = true
