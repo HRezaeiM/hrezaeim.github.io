@@ -284,7 +284,7 @@
   color: var(--color-darkmode-text-light);
 }
 
-.portfolio-cert h3 {
+.portfolio-cert h2 {
   margin-bottom: .25rem;
   font-size: 1.05rem;
   font-weight: 600;
@@ -412,7 +412,7 @@
     gap: .65rem;
   }
 
-  .portfolio-cert h3 {
+  .portfolio-cert h2 {
     font-size: .95rem;
   }
 }
@@ -636,6 +636,10 @@
   width: 100%;
   overflow: hidden;
   border-radius: .55rem;
+  background: #fff;
+}
+
+.dark .portfolio-hero-visual {
   background: #090909;
 }
 
@@ -644,6 +648,18 @@
   width: 100%;
   height: auto;
   object-fit: contain;
+}
+
+.portfolio-hero-image-dark {
+  display: none;
+}
+
+.dark .portfolio-hero-image-dark {
+  display: block;
+}
+
+.dark .portfolio-hero-image-light {
+  display: none;
 }
 
 .portfolio-hero-foot {
