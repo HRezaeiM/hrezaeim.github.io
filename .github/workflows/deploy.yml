@@ -2,7 +2,7 @@ name: Deploy Hugo site to GitHub Pages
 
 on:
   push:
-    branches: ["hugoplate-migration"]
+    branches: ["portfolio-redesign"]
   workflow_dispatch:
 
 permissions:
