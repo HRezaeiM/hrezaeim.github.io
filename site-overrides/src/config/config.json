@@ -1,6 +1,6 @@
 {
   "site": {
-    "title": "Hoora Rezaei Moghaddam | Applied AI & Machine Learning",
+    "title": "Hoora (Kimi) Rezaei Moghaddam | Applied AI & Machine Learning",
     "base_url": "https://hrezaeim.github.io",
     "base_path": "/",
     "trailing_slash": false,
@@ -9,7 +9,7 @@
     "logo_darkmode": "",
     "logo_width": "150",
     "logo_height": "30",
-    "logo_text": "Hoora Rezaei Moghaddam"
+    "logo_text": "Hoora (Kimi) Rezaei Moghaddam"
   },
   "settings": {
     "search": false,
@@ -27,7 +27,7 @@
   },
   "params": {
     "contact_form_action": "#contact",
-    "copyright": "© 2026 Hoora Rezaei Moghaddam. Built with Astroplate."
+    "copyright": "© 2026 Hoora (Kimi) Rezaei Moghaddam. Built with Astroplate."
   },
   "navigation_button": {
     "enable": true,
@@ -44,9 +44,9 @@
     "settings": {}
   },
   "metadata": {
-    "meta_author": "Hoora Rezaei Moghaddam",
+    "meta_author": "Hoora (Kimi) Rezaei Moghaddam",
     "meta_image": "/images/og-image.svg",
-    "meta_description": "Hoora Rezaei Moghaddam combines machine learning research and engineering to explore and build practical AI systems."
+    "meta_description": "Hoora (Kimi) Rezaei Moghaddam combines machine learning research and engineering to explore and build practical AI systems."
   },
   "llms": {
     "generate_llms_txt": true,

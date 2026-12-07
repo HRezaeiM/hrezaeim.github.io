@@ -1,4 +1,4 @@
-# Hoora Rezaei Moghaddam
+# Hoora (Kimi) Rezaei Moghaddam
 
 Personal portfolio website built on the official [Astroplate](https://github.com/zeon-studio/astroplate) starter by Zeon Studio.
 
