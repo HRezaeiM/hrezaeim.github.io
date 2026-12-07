@@ -268,10 +268,14 @@
 .portfolio-cert-number,
 .portfolio-cert-arrow {
   color: var(--color-text-light);
-  font-size: .75rem;
 }
 
 .portfolio-cert-arrow {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+  overflow: visible;
   transition: transform .2s ease;
 }
 
