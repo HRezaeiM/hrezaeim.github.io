@@ -1,25 +1,9 @@
-# Site settings
-title: Hoora's Blog
-email: hoora.rezaei@live.com
-description: A highly-motivated recently graduated Computer Science student seeking to applying my skills to advance machine learning and artificial intelligence. Looking forward to gaining further experience working in a team environment and build upon existing experience in software development. Striving to contribute to the success of a leading-edge organization.
-baseurl: "/identity-jekyll-theme" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
-
-# Identity
-your-name: Hoora Rezaei Moghaddam
-your-title: Machine Learning Engineer
-
-# Social settings
-500px_url:
-facebook_url: # https://facebook.com
-github_url: https://github.com/hrezaeim
-gitlab_url: 
-googleplus_url: # https://plus.google.com/
-instagram_url: https://instagram.com/hrezaeim
-linkedin_url: https://www.linkedin.com/in/hoorarezaeim/
-pinterest_url:
-slack_url:
-twitter_url: https://twitter.com/RMHoora
-
-# Build settings
+title: "Hoora Rezaei | Applied AI & Machine Learning"
+description: "Machine learning engineer working across applied AI, LLM systems, and production machine learning."
+url: "https://hrezaeim.github.io"
+baseurl: ""
 markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
